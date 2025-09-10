@@ -1,3 +1,9 @@
+# Backend .gitignore
 .env
-node_modules
-dist
+node_modules/
+dist/
+.vscode/
+.idea/
+.DS_Store
+logs/
+*.log
